@@ -87,6 +87,23 @@
             padding: 0.85rem;
             margin-bottom: 1.25rem;
         }
+        @media (max-width: 600px) {
+            .auth-container {
+                padding: 1rem 0.75rem;
+            }
+            .auth-card {
+                padding: 1.5rem 1.15rem;
+                border-radius: 16px;
+            }
+            .auth-title {
+                font-size: 1.4rem;
+            }
+        }
+        @media (max-width: 380px) {
+            .demo-box div[style*="grid-template-columns"] {
+                grid-template-columns: 1fr !important;
+            }
+        }
     </style>
 </head>
 <body>
@@ -249,6 +266,7 @@
             }
         });
     </script>
+    <script src="static/js/chat.js"></script>
 </body>
 </html>
 

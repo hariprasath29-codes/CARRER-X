@@ -270,3 +270,46 @@
     color: #4F46E5;
     border-color: #6366F1;
 }
+
+/* ==========================================================================
+   RESPONSIVE MEDIA QUERIES (LAPTOP & MOBILE) FOR INTRO
+   ========================================================================== */
+@media (max-width: 768px) {
+    .intro-stage {
+        padding: 1.25rem !important;
+        max-width: 95% !important;
+    }
+    .intro-title {
+        font-size: 2.2rem !important;
+    }
+    .intro-sub {
+        font-size: 0.95rem !important;
+    }
+    .intro-controls {
+        top: 12px !important;
+        right: 12px !important;
+    }
+    .intro-features-row {
+        gap: 6px !important;
+    }
+    .intro-feature-chip {
+        font-size: 0.72rem !important;
+        padding: 4px 10px !important;
+    }
+    .replay-intro-trigger {
+        bottom: 15px !important;
+        right: 15px !important;
+        padding: 5px 12px !important;
+        font-size: 0.76rem !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .intro-title {
+        font-size: 1.85rem !important;
+    }
+    .intro-pill {
+        font-size: 0.72rem !important;
+        padding: 4px 10px !important;
+    }
+}

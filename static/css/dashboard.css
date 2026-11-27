@@ -283,6 +283,118 @@
 }
 
 /* ==========================================================================
+   RESPONSIVE MEDIA QUERIES (LAPTOP & MOBILE) FOR DASHBOARD & LEADERBOARD
+   ========================================================================== */
+
+/* Laptop & Large Screen Display */
+@media (min-width: 1025px) {
+    .dashboard-banner {
+        padding: 1.75rem 2.25rem;
+    }
+    .chart-wrapper {
+        height: 280px;
+    }
+}
+
+/* Tablet & Mobile Screens (<= 768px) */
+@media (max-width: 768px) {
+    .dashboard-banner {
+        padding: 1.25rem 1rem !important;
+        border-radius: 14px !important;
+        margin-bottom: 1rem !important;
+    }
+    .dashboard-banner h1 {
+        font-size: 1.35rem !important;
+    }
+
+    .chart-wrapper {
+        height: 220px !important;
+    }
+
+    /* Placement Readiness Widget */
+    .readiness-container {
+        padding: 1.25rem 1rem !important;
+        border-radius: 14px !important;
+        margin-bottom: 1rem !important;
+    }
+    .readiness-score-dial {
+        width: 80px !important;
+        height: 80px !important;
+    }
+    .readiness-score-inner {
+        width: 62px !important;
+        height: 62px !important;
+    }
+    .readiness-score-inner div:first-child {
+        font-size: 1.25rem !important;
+    }
+
+    /* Notice Alert Items */
+    .notice-alert-item {
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        gap: 0.65rem !important;
+        padding: 0.75rem 1rem !important;
+    }
+
+    /* Leaderboard Podium Cards on Mobile */
+    .podium-card {
+        padding: 1.25rem 1rem !important;
+    }
+    .podium-avatar {
+        width: 56px !important;
+        height: 56px !important;
+        font-size: 1.35rem !important;
+    }
+    .podium-stats-row {
+        margin-top: 0.75rem !important;
+        padding-top: 0.75rem !important;
+    }
+    .podium-stats-row div > div:first-child {
+        font-size: 1.15rem !important;
+    }
+
+    /* Drive Cards */
+    .drive-card {
+        padding: 1.15rem 1.15rem !important;
+        border-radius: 14px !important;
+    }
+    .drive-company-badge {
+        width: 42px !important;
+        height: 42px !important;
+        font-size: 1.15rem !important;
+    }
+    .drive-package-tag {
+        font-size: 1rem !important;
+    }
+
+    /* Simulator Sliders */
+    .slider-group {
+        grid-template-columns: 1fr !important;
+        gap: 0.85rem !important;
+    }
+}
+
+/* Extra Small Phones (<= 480px) */
+@media (max-width: 480px) {
+    .dashboard-banner h1 {
+        font-size: 1.2rem !important;
+    }
+    .chart-wrapper {
+        height: 190px !important;
+    }
+    .podium-stats-row {
+        gap: 0.35rem !important;
+    }
+    .podium-stats-row div > div:first-child {
+        font-size: 1rem !important;
+    }
+    .podium-stats-row div > div:last-child {
+        font-size: 0.65rem !important;
+    }
+}
+
+/* ==========================================================================
    PRINT STYLES: Official Placement Readiness Dossier
    ========================================================================== */
 @media print {

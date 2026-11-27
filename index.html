@@ -107,6 +107,23 @@
             background: #10B981;
             box-shadow: 0 0 6px #10B981;
         }
+        @media (max-width: 600px) {
+            .auth-container {
+                padding: 1rem 0.75rem;
+            }
+            .auth-card {
+                padding: 1.5rem 1.15rem;
+                border-radius: 16px;
+            }
+            .auth-title {
+                font-size: 1.35rem;
+            }
+        }
+        @media (max-width: 380px) {
+            .demo-credentials-box div[style*="grid-template-columns"] {
+                grid-template-columns: 1fr !important;
+            }
+        }
     </style>
 </head>
 <body>
@@ -348,5 +365,6 @@
             }
         });
     </script>
+    <script src="static/js/chat.js"></script>
 </body>
 </html>

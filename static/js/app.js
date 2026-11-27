@@ -11,6 +11,7 @@ document.addEventListener('DOMContentLoaded', () => {
     highlightActiveNav();
     initSidebarScrollPersistence();
     initBackendStatusBadge();
+    initChatAssistant();
 });
 
 // Update student profile in sidebar
@@ -243,3 +244,17 @@ window.showToast = function(message, type = 'info') {
         setTimeout(() => toast.remove(), 300);
     }, 4000);
 };
+
+// Initialize CareerX Placement AI Chat Assistant (Responsive on Laptop & Mobile)
+function initChatAssistant() {
+    if (window.CareerXChat && typeof window.CareerXChat.init === 'function') {
+        window.CareerXChat.init();
+        return;
+    }
+    if (!document.querySelector('script[src*="chat.js"]')) {
+        const script = document.createElement('script');
+        script.src = 'static/js/chat.js';
+        script.defer = true;
+        document.body.appendChild(script);
+    }
+}
